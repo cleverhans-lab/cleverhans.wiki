@@ -3,5 +3,7 @@
 This checklist should be followed when releasing a new version of CleverHans:
 
 * Ensure that no outstanding issues need to be addressed (e.g., bugs that may impact benchmarks)
+* Update README.md to reflect new version number
+* Create new version on GitHub with summary of important changes with respect to last version
 * Update pypi 
 * Update the arXiv technical report
