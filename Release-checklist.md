@@ -6,4 +6,4 @@ This checklist should be followed when releasing a new version of CleverHans:
 * Update README.md to reflect new version number and updated list of authors
 * Create new version on GitHub with summary of important changes with respect to last version
 * Update pypi 
-* Update the arXiv technical report
+* Update the arXiv technical report and its citation on the library's README.md
