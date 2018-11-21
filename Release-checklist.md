@@ -5,5 +5,5 @@ This checklist should be followed when releasing a new version of CleverHans:
 * Ensure that no outstanding issues need to be addressed (e.g., bugs that may impact benchmarks)
 * Update README.md to reflect new version number and updated list of authors
 * Create new version on GitHub with summary of important changes with respect to last version
-* Update pypi 
+* Update pypi: https://packaging.python.org/tutorials/packaging-projects/
 * Update the arXiv technical report and its citation on the library's README.md
