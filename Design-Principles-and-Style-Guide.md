@@ -24,24 +24,32 @@ This page outline some basic design principles and style guide adopted for [Clev
 ## Error handling
 
 1. Use exceptions instead of assertions to validate function arguments.
-   
+   Use assertions only to verify 'impossible conditions'. Examples:
+
    ```
-   # YES:
+   # YES: use exceptions when verifying arguments
    def some_function(arg1, arg2, arg3):
      if arg1 < 0.0:
        raise ValueError('Invalid argument arg1')
      ...
 
-   # NO:
+   # NO: don't use assert to verify arguments
    def some_function(arg1, arg2, arg3):
      assert arg1 >= 0.0
      ...
-   ```
 
-2. Use assertions only to verify 'impossible' conditions
-   ```
+   # YES: use assert to verify impossible condition
    def square(x):
      y = x*x
      assert y >= 0
      return y
-  ```
+   ```
+
+   There is general consensus
+   ([1](https://mail.python.org/pipermail/python-list/2013-November/660568.html),
+    [2](https://dbader.org/blog/python-assert-tutorial),
+    [3](https://medium.com/@jadhavmanoj/python-what-is-raise-and-assert-statement-c3908697bc62),
+    [4](http://www.drdobbs.com/jvm/assertations-vs-exceptions/228701655))
+   among many engineers that assertions should be used to verify
+   impossible conditions (i.e. things which should never happen),
+   while exceptions should be used for all other error handling.
