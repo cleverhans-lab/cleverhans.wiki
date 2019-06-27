@@ -37,3 +37,11 @@ This page outline some basic design principles and style guide adopted for [Clev
      assert arg1 >= 0.0
      ...
    ```
+
+2. Use assertions only to verify 'impossible' conditions
+   ```
+   def square(x):
+     y = x*x
+     assert y >= 0
+     return y
+  ```
