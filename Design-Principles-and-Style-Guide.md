@@ -4,8 +4,8 @@ This page outline some basic design principles and style guide adopted for [Clev
 
 **Cleverhans v4** is library for adversarial examples research designed with following principles in mind:
 
-* Light-weight
-* Multi-framework
+* **Light-weight**. 
+* **Multi-framework**. We strive to support multiple machine learning frameworks (like Tensorflow, PyTorch, JAX).
 * Adversarial attacks are core of the library.
 
 # Style guide
@@ -45,11 +45,8 @@ This page outline some basic design principles and style guide adopted for [Clev
      return y
    ```
 
-   There is general consensus
-   ([1](https://mail.python.org/pipermail/python-list/2013-November/660568.html),
+   Assertion generally should be used only as an debugging aid to verify impossible conditions
+   (see [1](https://mail.python.org/pipermail/python-list/2013-November/660568.html),
     [2](https://dbader.org/blog/python-assert-tutorial),
     [3](https://medium.com/@jadhavmanoj/python-what-is-raise-and-assert-statement-c3908697bc62),
-    [4](http://www.drdobbs.com/jvm/assertations-vs-exceptions/228701655))
-   among many engineers that assertions should be used to verify
-   impossible conditions (i.e. things which should never happen),
-   while exceptions should be used for all other error handling.
+    [4](http://www.drdobbs.com/jvm/assertations-vs-exceptions/228701655) for explanations).
