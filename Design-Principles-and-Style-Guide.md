@@ -10,12 +10,13 @@ This page outline some basic design principles and style guide adopted for [Clev
 
 # Style guide
 
-## General language recommendations
+## General language rules
 
-1. Cleverhans v4 only supports Python 3.
+1. Cleverhans v4 supports only Python 3.
 
 2. Cleverhans v4 generally follows [PEP8](https://www.python.org/dev/peps/pep-0008/) style with following exceptions:
   * Use 2 spaces per indentation level (instead of 4).
   * Maximum line length is 120 characters (instead of 79).
 
-
+3. Python linter with [custom set of rules](https://github.com/tensorflow/cleverhans/blob/master/.pylintrc) is used for automatic validation of the code.
+   Note that linter can only catch basic violations of style guide, contributors and reviewers should use their own judgement in addition to linter.
