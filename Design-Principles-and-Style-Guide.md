@@ -7,7 +7,7 @@ This page outlines some basic design principles and style guide adopted for [Cle
 * **Light-weight**. We want Cleverhans v4 to be lightweight to use and its code to be clean and easy to read.
    In particular we want to avoid unnecessary abstractions and indirections in the code. In addition, we prefer to limit the number of dependencies on other libraries.
 * **Multi-framework**. We strive to support multiple machine learning frameworks (like Tensorflow, PyTorch, JAX).
-* **Adversarial attacks are the core of the library**. We are not trying to make yet another generic frameworks for machine learning, we only focusing on minimal set of building blocks which are necessary to explore ideas related to adversarial examples and robustness. Thus models, datasets, etc... are not considered part of the library, however they may be included in examples and tutorials to demonstrate how library could be used.
+* **Adversarial attacks are the core of the library**. We are not trying to make yet another generic frameworks for machine learning, we only focusing on minimal set of building blocks which are necessary to explore ideas related to adversarial examples and robustness. Thus models, datasets, etc... are not considered part of the library, however they may be included in examples and tutorials to demonstrate how the library can be used.
 
 # Style guide
 
