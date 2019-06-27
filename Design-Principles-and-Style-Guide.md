@@ -20,3 +20,20 @@ This page outline some basic design principles and style guide adopted for [Clev
 
 3. Python linter with [custom set of rules](https://github.com/tensorflow/cleverhans/blob/master/.pylintrc) is used for automatic validation of the code.
    Note that linter can only catch basic violations of style guide, contributors and reviewers should use their own judgement in addition to linter.
+
+## Error handling
+
+1. Use exceptions instead of assertions to validate function arguments.
+   
+   ```
+   # YES:
+   def some_function(arg1, arg2, arg3):
+     if arg1 < 0.0:
+       raise ValueError('Invalid argument arg1')
+     ...
+
+   # NO:
+   def some_function(arg1, arg2, arg3):
+     assert arg1 >= 0.0
+     ...
+   ```
